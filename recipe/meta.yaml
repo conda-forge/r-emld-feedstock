@@ -3,7 +3,7 @@
 
 package:
   name: r-emld
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7f1b34ff70b20a38f7269bdb05d98dc6c584f6951ceb40f239eb9f07be5f7b5a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
